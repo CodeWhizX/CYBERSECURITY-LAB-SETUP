@@ -1,6 +1,6 @@
 # CYBERSECURITY-LAB-SETUP
 Isolated virtual lab built with VirtualBox and Kali Linux for cybersecurity testing and penetration testing practice.
-# Cybersecurity Virtual Lab Setup (Networkwalks WK1-PM1)
+# Cybersecurity Virtual Lab Setup 
 
 An isolated, controlled virtual lab environment built with **Oracle VM VirtualBox**, **Kali Linux** (attacker and analysis node), and **Windows 10** (target endpoint) running inside a private virtual NAT Network (`10.0.0.0/24`).
 
